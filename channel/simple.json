@@ -1,23 +1,20 @@
 {
-  "schema": 1,
-  "mode": "github-release-v1",
-  "maintenance": {
-    "enabled": false,
-    "message": "Client maintenance. Please try again later."
-  },
-  "client": {
-    "enabled": true,
-    "private": true,
-    "owner": "stepanpeep",
-    "repository": "neverlose-builds",
-    "tag": "client-0.1.5",
-    "asset": "Neverlose-client.nlc",
-    "version": "Nighlty 0.1.5",
-    "protection": {
-      "mode": "aes-256-gcm-v1",
-      "keyOwner": "stepanpeep",
-      "keyRepository": "neverlose-keys",
-      "keyTag": "keys"
-    }
-  }
+    "schema":  1,
+    "mode":  "github-release-v1",
+    "maintenance":  {
+                        "enabled":  false,
+                        "message":  "Client maintenance. Please try again later."
+                    },
+    "client":  {
+                   "enabled":  true,
+                   "private":  false,
+                   "owner":  "stepanpeep",
+                   "repository":  "neverlose-releases",
+                   "tag":  "client-0.1.5",
+                   "asset":  "Neverlose-client.jar",
+                   "version":  "Nighlty 0.1.5",
+                   "revision":  813124772,
+                   "size":  116386294,
+                   "sha256":  "f0d8acabc1536868316cce3d78efb59438a2e0d6c0a2fa0b77401702e962079b"
+               }
 }
