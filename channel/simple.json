@@ -11,11 +11,11 @@
                    "private":  false,
                    "owner":  "stepanpeep",
                    "repository":  "neverlose-releases",
-                   "tag":  "client-public-20261207204416-d2d1cbd2b8964395abb40d6822c3f270",
+                   "tag":  "client-public-20261208131929-a6161cad9f2e48c3974ff88187f2f6b7",
                    "asset":  "Neverlose-client.jar",
                    "version":  "Nighlty 0.1.5",
-                   "revision":  847300802,
-                   "size":  116475995,
-                   "sha256":  "2d126dd2143a83b8e1d651af7187043ac445b498a8842481841d1965e7c438f1"
+                   "revision":  850554458,
+                   "size":  116476275,
+                   "sha256":  "a64a1b1df90d64ac32f3780cc5958842b336a819c7df1b953029f72601fdef63"
                }
 }
