@@ -17,5 +17,11 @@
                    "revision":  852046674,
                    "size":  116515406,
                    "sha256":  "b2d04d6ca3d7cf8e1205a96cf69b1b2e73d560eb49468104422d6fc71384dc68"
+               },
+    "loader":  {
+                   "minimumBuild":  3,
+                   "latestBuild":  3,
+                   "downloadUrl":  "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-public-3-20261208-557bcdff71d847029a9e4d4179589958/NLLoaderPreview-build3-20261208.zip",
+                   "sha256":  "024f3bd5ea686ea14882f9afae878f02096e0f74ff044fc5ed53903862b7a907"
                }
 }
