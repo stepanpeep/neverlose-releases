@@ -1,27 +1,4 @@
 {
     "schema":  1,
-    "mode":  "github-release-v1",
-    "maintenance":  {
-                        "enabled":  false,
-                        "message":  "Client maintenance. Please try again later."
-                    },
-    "client":  {
-                   "enabled":  true,
-                   "mode":  "github-release-v1",
-                   "private":  false,
-                   "owner":  "stepanpeep",
-                   "repository":  "neverlose-releases",
-                   "tag":  "client-public-20261211195448-81042f51f00a4579b72911dac7a3a828",
-                   "asset":  "Neverlose-client.jar",
-                   "version":  "Nighlty 0.1.5",
-                   "revision":  866998606,
-                   "size":  116537564,
-                   "sha256":  "95b1064555b8de25ac9d105e63e7c606e5b532197735980b40b728e20e45cb8c"
-               },
-    "loader":  {
-                   "minimumBuild":  3,
-                   "latestBuild":  3,
-                   "downloadUrl":  "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-public-3-20261208-557bcdff71d847029a9e4d4179589958/NLLoaderPreview-build3-20261208.zip",
-                   "sha256":  "024f3bd5ea686ea14882f9afae878f02096e0f74ff044fc5ed53903862b7a907"
-               }
+    "mode":  "signed-release-v1"
 }
