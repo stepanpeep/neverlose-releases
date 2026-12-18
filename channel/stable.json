@@ -1,29 +1,34 @@
 {
     "schema":  1,
-    "revision":  4,
-    "issuedAt":  1792490868,
-    "expiresAt":  1795082868,
+    "revision":  6,
+    "issuedAt":  1797558706,
+    "expiresAt":  1798163506,
     "maintenance":  {
-                        "enabled":  false,
-                        "message":  "Client maintenance. Please try again later."
+                        "message":  "",
+                        "enabled":  false
                     },
     "loader":  {
-                   "minimumBuild":  2,
-                   "latestBuild":  2,
+                   "minimumBuild":  6,
                    "downloadUrl":  "",
-                   "sha256":  ""
+                   "sha256":  "",
+                   "latestBuild":  6
                },
     "client":  {
                    "enabled":  true,
-                   "delivery":  "fabric-jar-v1",
-                   "private":  true,
-                   "owner":  "stepanpeep",
-                   "repository":  "neverlose-builds",
-                   "tag":  "client-0.1.5",
-                   "asset":  "Neverlose-client.jar",
-                   "version":  "nighlty 0.1.5",
-                   "revision":  2,
-                   "size":  152748434,
-                   "sha256":  "4227ea672806ea8ca2d86f0cdefc4c3959426716139381b65e88231db0df8513"
+                   "delivery":  "fabric-session-v1",
+                   "private":  false,
+                   "serviceOrigin":  "https://neverlose-delivery.stepstepikov.workers.dev",
+                   "releaseId":  "client-20261216-4ff38f2a0c6d",
+                   "revision":  3,
+                   "size":  116584545,
+                   "sha256":  "b6067e153aff672924c95ca178268b01f66ab99977f5255360c5cfb0d277d13f",
+                   "version":  "1.0-SNAPSHOT",
+                   "modId":  "neverlose",
+                   "modVersion":  "1.0-SNAPSHOT",
+                   "protection":  {
+                                      "mode":  "aes-256-gcm-session-v1",
+                                      "plainSha256":  "ee09629b1dd0dac2091db0e43584ec4c305e511a4a14aa5591758c1284d87ebe",
+                                      "plainSize":  116584501
+                                  }
                }
 }
