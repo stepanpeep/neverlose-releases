@@ -1,34 +1,37 @@
 {
     "schema":  1,
-    "revision":  6,
-    "issuedAt":  1797558706,
-    "expiresAt":  1798163506,
+    "revision":  7,
+    "issuedAt":  1797779571,
+    "expiresAt":  1800371571,
     "maintenance":  {
                         "message":  "",
                         "enabled":  false
                     },
     "loader":  {
-                   "minimumBuild":  6,
-                   "downloadUrl":  "",
-                   "sha256":  "",
-                   "latestBuild":  6
+                   "minimumBuild":  7,
+                   "downloadUrl":  "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-7-20261220/Neverlose-loader-7.zip",
+                   "sha256":  "9bc14cca0b018a634d33006862defe81b7bc3afb13956aa8de3b25b599277ed3",
+                   "latestBuild":  7
                },
     "client":  {
                    "enabled":  true,
-                   "delivery":  "fabric-session-v1",
+                   "delivery":  "fabric-nlc-v1",
                    "private":  false,
-                   "serviceOrigin":  "https://neverlose-delivery.stepstepikov.workers.dev",
-                   "releaseId":  "client-20261216-4ff38f2a0c6d",
-                   "revision":  3,
-                   "size":  116584545,
-                   "sha256":  "b6067e153aff672924c95ca178268b01f66ab99977f5255360c5cfb0d277d13f",
-                   "version":  "1.0-SNAPSHOT",
-                   "modId":  "neverlose",
-                   "modVersion":  "1.0-SNAPSHOT",
+                   "owner":  "stepanpeep",
+                   "repository":  "neverlose-releases",
+                   "tag":  "client-nlc-20261220",
+                   "asset":  "Neverlose-client.nlc",
+                   "version":  "Nightly 0.1.5",
+                   "revision":  2026122001,
+                   "size":  116872032,
+                   "sha256":  "c8ee7ea7d4a3375a4a2c4e24620009b0e80abcdcabda075fdf079310bf2de872",
                    "protection":  {
-                                      "mode":  "aes-256-gcm-session-v1",
-                                      "plainSha256":  "ee09629b1dd0dac2091db0e43584ec4c305e511a4a14aa5591758c1284d87ebe",
-                                      "plainSize":  116584501
-                                  }
+                                      "mode":  "aes-256-gcm-v1",
+                                      "keyHex":  "c6f92fb5ca657118bd23a2bd4c6a50b90358a174362ec4c67bf49acb856ef17e",
+                                      "plainSha256":  "fe8b5ed8bf302b5024c39d48bcf84dac9260928ae6d5c1b5855229caa70aba03",
+                                      "plainSize":  116871988
+                                  },
+                   "modId":  "neverlose",
+                   "modVersion":  "1.0-SNAPSHOT"
                }
 }
