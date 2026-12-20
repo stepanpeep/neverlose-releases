@@ -1,8 +1,8 @@
 {
     "schema":  1,
-    "revision":  9,
-    "issuedAt":  1797785608,
-    "expiresAt":  1800377608,
+    "revision":  10,
+    "issuedAt":  1797806859,
+    "expiresAt":  1800398859,
     "maintenance":  {
                         "message":  "",
                         "enabled":  false
@@ -19,17 +19,17 @@
                    "private":  false,
                    "owner":  "stepanpeep",
                    "repository":  "neverlose-releases",
-                   "tag":  "client-nlc-20261220",
+                   "tag":  "client-nlc-20261220-2",
                    "asset":  "Neverlose-client.nlc",
                    "version":  "Nightly 0.1.5",
-                   "revision":  2026122001,
-                   "size":  116872032,
-                   "sha256":  "c8ee7ea7d4a3375a4a2c4e24620009b0e80abcdcabda075fdf079310bf2de872",
+                   "revision":  2026122002,
+                   "size":  116900398,
+                   "sha256":  "bd2c614e09f08597186881501b2276abb142c063b8c4e87b2f8be5b21814c59c",
                    "protection":  {
                                       "mode":  "aes-256-gcm-v1",
-                                      "keyHex":  "c6f92fb5ca657118bd23a2bd4c6a50b90358a174362ec4c67bf49acb856ef17e",
-                                      "plainSha256":  "fe8b5ed8bf302b5024c39d48bcf84dac9260928ae6d5c1b5855229caa70aba03",
-                                      "plainSize":  116871988
+                                      "keyHex":  "71848bdc607885fa1631f360fce8068d7b0f36ab8101163a51aa6e5af27dc0fe",
+                                      "plainSha256":  "fbd132eb317ad9cc4ed7560e729fae974afef03c424b7247b309039ebd17c052",
+                                      "plainSize":  116900354
                                   },
                    "modId":  "neverlose",
                    "modVersion":  "1.0-SNAPSHOT"
