@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "revision":  8,
-    "issuedAt":  1797784669,
-    "expiresAt":  1800376669,
+    "revision":  9,
+    "issuedAt":  1797785608,
+    "expiresAt":  1800377608,
     "maintenance":  {
                         "message":  "",
                         "enabled":  false
                     },
     "loader":  {
-                   "minimumBuild":  8,
-                   "downloadUrl":  "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-8-20261220/Neverlose-loader-8.zip",
-                   "sha256":  "e1e8953816c0256d69e8de011defe545411058ccc30fdc36ddc6b66c6512168b",
-                   "latestBuild":  8
+                   "minimumBuild":  9,
+                   "downloadUrl":  "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-9-20261220/Neverlose-loader-9.zip",
+                   "sha256":  "6b9ed1d3a3d3b3c654912d6cc9859e16490c6fc73d3162de0b4fcca8bf5d2af2",
+                   "latestBuild":  9
                },
     "client":  {
                    "enabled":  true,
