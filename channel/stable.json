@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": 11,
-  "issuedAt": 1798412972,
-  "expiresAt": 1800313772,
+  "revision": 12,
+  "issuedAt": 1798413147,
+  "expiresAt": 1800313947,
   "maintenance": {
-    "message": "We're updating the loader and client for Minecraft 26.4.1 and Nightly 0.1.6. Please try again later.",
+    "message": "The loader and client are being updated. Please try again later.",
     "enabled": true
   },
   "loader": {
