@@ -1,37 +1,37 @@
 {
   "schema": 1,
-  "revision": 12,
-  "issuedAt": 1798413147,
-  "expiresAt": 1800313947,
+  "revision": 13,
+  "issuedAt": 1798500614,
+  "expiresAt": 1801092614,
   "maintenance": {
-    "message": "The loader and client are being updated. Please try again later.",
-    "enabled": true
+    "message": "",
+    "enabled": false
   },
   "loader": {
-    "minimumBuild": 9,
-    "downloadUrl": "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-9-20261220/Neverlose-loader-9.zip",
-    "sha256": "6b9ed1d3a3d3b3c654912d6cc9859e16490c6fc73d3162de0b4fcca8bf5d2af2",
-    "latestBuild": 9
+    "downloadUrl": "https://github.com/stepanpeep/neverlose-releases/releases/download/loader-10-20261229/Neverlose-loader-10.zip",
+    "sha256": "2cc862743c02dcb136a0e416010068b5c4f0458b557f4fdc1e993f8c1fcd6677",
+    "latestBuild": 10,
+    "minimumBuild": 10
   },
   "client": {
-    "enabled": false,
+    "enabled": true,
     "delivery": "fabric-nlc-v1",
     "private": false,
     "owner": "stepanpeep",
     "repository": "neverlose-releases",
-    "tag": "client-nlc-20261220-2",
+    "tag": "client-nlc-20261229-1",
     "asset": "Neverlose-client.nlc",
-    "version": "Nightly 0.1.5",
-    "revision": 2026122002,
-    "size": 116900398,
-    "sha256": "bd2c614e09f08597186881501b2276abb142c063b8c4e87b2f8be5b21814c59c",
+    "version": "Nightly 0.1.6",
+    "revision": 2026122901,
+    "size": 124196717,
+    "sha256": "bfb895012f2467c785e72e06f44be3cc3dc3ccdfd8295cd895498d4ee73ec224",
     "protection": {
       "mode": "aes-256-gcm-v1",
-      "keyHex": "71848bdc607885fa1631f360fce8068d7b0f36ab8101163a51aa6e5af27dc0fe",
-      "plainSha256": "fbd132eb317ad9cc4ed7560e729fae974afef03c424b7247b309039ebd17c052",
-      "plainSize": 116900354
+      "keyHex": "cab07683542c21d2269c156d7ae36fc9f9408100fbdba7be1c12bccf091f81b8",
+      "plainSha256": "b47a6efa3d95495ef97f4416a4b3842f414687db343d9e83455405de163abcf9",
+      "plainSize": 124196673
     },
     "modId": "neverlose",
-    "modVersion": "1.0-SNAPSHOT"
+    "modVersion": "0.1.6-nightly+mc26.4.1"
   }
 }
